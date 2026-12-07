@@ -1,0 +1,16 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: payments
+  namespace: prod
+spec:
+  replicas: 3
+  template:
+    spec:
+      containers:
+        - name: app
+          image: payments:2.4.1
+          ports:
+            - containerPort: 8080
+        - name: sidecar
+          image: envoy:1.30

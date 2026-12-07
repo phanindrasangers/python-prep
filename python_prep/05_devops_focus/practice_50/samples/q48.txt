@@ -1,0 +1,5 @@
+NAME           READY   STATUS             RESTARTS   AGE
+api-7d9f       1/1     Running            0          2d
+worker-5c2     0/1     CrashLoopBackOff   7          2d
+batch-1a       0/1     Error              1          3h
+cron-init      0/1     Completed          0          5d

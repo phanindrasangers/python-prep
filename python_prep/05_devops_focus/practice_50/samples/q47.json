@@ -1,0 +1,13 @@
+{
+  "items": [
+    {"metadata": {"name": "api-7d9f", "namespace": "prod"},
+     "status": {"phase": "Running", "containerStatuses": [
+       {"name": "api", "ready": true, "restartCount": 0, "state": {"running": {}}}]}},
+    {"metadata": {"name": "worker-5c2", "namespace": "prod"},
+     "status": {"phase": "Running", "containerStatuses": [
+       {"name": "worker", "ready": false, "restartCount": 7, "state": {"waiting": {"reason": "CrashLoopBackOff"}}}]}},
+    {"metadata": {"name": "batch-1a", "namespace": "dev"},
+     "status": {"phase": "Failed", "containerStatuses": [
+       {"name": "batch", "ready": false, "restartCount": 1, "state": {"terminated": {"reason": "Error"}}}]}}
+  ]
+}

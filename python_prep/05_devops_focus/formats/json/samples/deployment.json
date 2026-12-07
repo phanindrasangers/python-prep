@@ -1,0 +1,10 @@
+{
+  "name": "payments",
+  "replicas": 3,
+  "spec": {
+    "containers": [
+      {"name": "app", "image": "payments:2.4.1", "port": 8080},
+      {"name": "sidecar", "image": "envoy:1.30"}
+    ]
+  }
+}

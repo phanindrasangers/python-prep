@@ -1,0 +1,10 @@
+{
+  "items": [
+    {"metadata": {"name": "api-7d9f", "namespace": "prod"},
+     "status": {"phase": "Running"}},
+    {"metadata": {"name": "worker-5c2", "namespace": "prod"},
+     "status": {"phase": "Pending"}},
+    {"metadata": {"name": "batch-1a", "namespace": "dev"},
+     "status": {"phase": "Failed"}}
+  ]
+}

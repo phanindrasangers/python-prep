@@ -1,0 +1,5 @@
+[
+  {"name": "web-1", "env": "prod", "status": "running", "port": 8080},
+  {"name": "web-2", "env": "prod", "status": "stopped", "port": 8080},
+  {"name": "db-1", "env": "dev", "status": "running", "port": 5432}
+]

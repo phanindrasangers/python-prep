@@ -1,0 +1,5 @@
+name,env,cpu,memory,status
+web-1,prod,2,4096,running
+web-2,prod,2,4096,stopped
+db-1,dev,4,8192,running
+cache-1,dev,1,2048,down

@@ -1,0 +1,7 @@
+{
+  "servers": [
+    {"name": "web-1", "status": "running", "ip": "10.0.0.1"},
+    {"name": "web-2", "status": "stopped", "ip": "10.0.0.2"},
+    {"name": "db-1", "status": "running", "ip": "10.0.0.3"}
+  ]
+}

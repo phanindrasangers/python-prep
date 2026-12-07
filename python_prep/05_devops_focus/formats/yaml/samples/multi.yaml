@@ -1,0 +1,9 @@
+kind: Service
+metadata:
+  name: payments-svc
+---
+kind: ConfigMap
+metadata:
+  name: payments-config
+data:
+  LOG_LEVEL: info
